@@ -16,7 +16,7 @@ export const site = {
     name: "Vivek Gupta",
     designation: "Grievance Redressal Officer",
     email: "grievance@vindusholdingslimited.com",
-    phone: "+91 88008 46355",
+    phone: "+91 89491 85398",
   },
   lsps: [
     {
